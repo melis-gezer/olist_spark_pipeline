@@ -1,0 +1,26 @@
+# virtual env
+.venv/
+venv/
+
+# pycharm
+.idea/
+
+# python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# logs
+*.log
+
+# local env files
+.env
+*.env
+
+# data outputs
+data/processed/
+data/intermediate/
+
+# raw olist data (big, keep local only)
+data/raw/
+
